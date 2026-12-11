@@ -1,0 +1,114 @@
+{
+  "skill_description": "XXD Panel 389｜Thought-Box Doodle Comic: keeps the photo as a true photograph in the upper half, then turns its subject and a specific action into a minimalist single-panel comic below. A large hand-drawn frame with wobbly, even-weight, round-ended lines holds a centred, multi-line inner thought in lettering drawn with the same pen. At the frame's lower edge, a tiny dot-eyed figure and one simple prop are undercut by a short reply in a speech bubble on the right. A single pale, low-chroma accent drawn from the photo colours the design; the clean white ground, balanced margins and empty areas stay free of decoration. Outputs PNG top-bottom comparisons or design-only images from one photo or a folder. Use when the user invokes xxd-panel-389 or asks for a hand-drawn thought-box comic with a small figure, one prop and a dry reply from a photo.",
+  "short_description": "心声涂框：把照片里的动作画成大字心声与小人回话的单格漫画",
+  "zh-CN": {
+    "name": "心声涂框",
+    "tagline": "把照片里的具体动作变成大字心声、小人和一句拆台回话。",
+    "look": "上半保留原照片的真实摄影样子，不加新字。下半是纯白底的单格漫画：等粗、圆头、微微抖动的线条画出四角交叉出头的大框，框内居中写多行心声，字和线像出自同一支笔；框下沿缩着点眼短横嘴的小人和一件简笔道具，右侧气泡补上一句短回话。照片中的颜色只取一处淡淡的低纯度粉彩，图文占据下半大部分，边距匀净，空白处不加装饰。",
+    "traits": [
+      "抖动单线手绘大框",
+      "居中的多行心声",
+      "框边小人与简笔道具",
+      "右侧短回话气泡",
+      "淡彩纯白漫画底"
+    ],
+    "good": [
+      "动作或物件明确的单人照片",
+      "一只动物或一件日常物品的近景",
+      "植物、食物或风景中有清楚主体的照片"
+    ],
+    "poor": [
+      "主体很多、难以提炼一个动作的拥挤场景",
+      "希望保留照片所有细节并在下半继续写实的需求",
+      "需要复杂背景装饰或长篇说明文字的需求"
+    ]
+  },
+  "en": {
+    "name": "Thought-Box Doodle Comic",
+    "tagline": "Pairs a photo with a wobbly thought frame, tiny figure and deadpan reply.",
+    "look": "The upper half keeps the photo's true photographic look, without added words. Below, a single-panel comic sits on pure white: an oversized hand-drawn frame has even, round-ended, slightly wobbly lines with corners that cross beyond the edges. Several centred lines of thought lettering fill the frame, drawn as if with the same pen; a tiny dot-eyed, dash-mouthed figure and one simple prop tuck along its lower edge, while a short reply sits in a speech bubble on the right. One pale, low-chroma pastel accent comes from the photo, and the drawing fills most of the lower half with even margins and undecorated white space.",
+    "traits": [
+      "Wobbly single-line frame",
+      "Centred inner-thought lettering",
+      "Tiny figure and simple prop",
+      "Right-side reply bubble",
+      "Pale accent on white"
+    ],
+    "good": [
+      "A person caught in a clear action",
+      "A close photo of one animal or everyday object",
+      "A plant, meal or landscape with one clear subject"
+    ],
+    "poor": [
+      "Crowded scenes with no single action to distil",
+      "Requests to preserve every detail in a realistic lower half",
+      "Requests for a decorated background or long explanatory copy"
+    ]
+  },
+  "ja": {
+    "name": "心の声の落書き枠",
+    "tagline": "写真の一場面を、大きな心の声と小さな人物の返事で漫画にします。",
+    "look": "上半分は写真らしい質感を保ち、新しい文字は加えません。下半分は純白の一コマ漫画です。太さのそろった丸い端の揺れる線で、角が交差してはみ出す大きな枠を描き、中央に数行の心の声を同じペンで書いたように置きます。枠の下辺には点の目と短い口の小さな人物、簡略化した小道具を添え、右側の吹き出しに短い返事を入れます。写真から取った淡く彩度の低い色を一か所だけ使い、下半分の余白は均等に保ち、空白に飾りを足しません。",
+    "traits": [
+      "揺れる一本線の大枠",
+      "中央に置いた心の声",
+      "小さな人物と小道具",
+      "右側の短い吹き出し",
+      "白地と淡い差し色"
+    ],
+    "good": [
+      "動作がはっきりした一人の写真",
+      "一匹の動物や日用品の近景",
+      "主役が明確な植物、料理、風景"
+    ],
+    "poor": [
+      "主役や動作を絞りにくい人混み",
+      "下半分も写真の細部を保ちたい場合",
+      "背景の飾りや長い説明文が必要な場合"
+    ]
+  },
+  "ko": {
+    "name": "속마음 낙서 프레임",
+    "tagline": "사진 속 한 장면을 큰 속마음 글씨와 작은 인물의 한마디로 만화처럼 바꿉니다.",
+    "look": "위쪽 절반은 사진의 실제 촬영 느낌을 유지하고 새 글자는 넣지 않습니다. 아래쪽은 순백 바탕의 한 컷 만화입니다. 굵기가 일정하고 끝이 둥근 살짝 흔들리는 선으로 모서리가 교차해 삐져나오는 큰 틀을 그리고, 가운데 여러 줄의 속마음을 같은 펜으로 쓴 듯 배치합니다. 틀 아래쪽에는 점눈과 짧은 입의 작은 인물, 간단한 소품 하나를 두고 오른쪽 말풍선에 짧은 대답을 넣습니다. 사진에서 가져온 옅고 채도 낮은 파스텔색을 한곳에만 쓰며, 아래쪽의 여백은 고르게 두고 빈 곳에 장식을 더하지 않습니다.",
+    "traits": [
+      "흔들리는 한 줄 큰 틀",
+      "가운데 놓인 속마음 글씨",
+      "작은 인물과 간단한 소품",
+      "오른쪽 짧은 말풍선",
+      "흰 바탕과 옅은 강조색"
+    ],
+    "good": [
+      "동작이 분명한 한 사람의 사진",
+      "동물 한 마리나 생활용품 하나의 근접 사진",
+      "주제가 뚜렷한 식물, 음식, 풍경 사진"
+    ],
+    "poor": [
+      "하나의 동작을 고르기 어려운 복잡한 장면",
+      "아래쪽에도 사진의 세부를 모두 보존하려는 경우",
+      "장식 배경이나 긴 설명 문구가 필요한 경우"
+    ]
+  },
+  "ar": {
+    "name": "إطار الخاطرة المرسوم",
+    "tagline": "يحوّل مشهداً من الصورة إلى خاطرة كبيرة وشخصية صغيرة تردّ عليها.",
+    "look": "يحافظ النصف العلوي على مظهر الصورة الفوتوغرافي، من دون إضافة كلمات. أما النصف السفلي فهو مشهد كرتوني واحد على أرضية بيضاء صافية: إطار كبير مرسوم بخطوط متساوية السمك، مستديرة الأطراف ومتعرجة قليلاً، تتجاوز زواياه حدود الإطار وتتقاطع. تتوسطه عدة أسطر من الخاطرة، كأنها كُتبت بالقلم نفسه؛ وعند حافته السفلية شخصية صغيرة بعينين نقطتين وفم قصير مع غرض مبسط واحد، بينما تحمل فقاعة على اليمين رداً مقتضباً. يظهر لون باستيل واحد باهت منخفض التشبع مأخوذ من الصورة، وتبقى الهوامش متوازنة والمساحات البيضاء خالية من الزينة.",
+    "traits": [
+      "إطار كبير بخط متعرج",
+      "خاطرة متعددة الأسطر في الوسط",
+      "شخصية صغيرة وغرض مبسط",
+      "فقاعة رد على اليمين",
+      "أرضية بيضاء ولمسة باهتة"
+    ],
+    "good": [
+      "صورة لشخص واحد في فعل واضح",
+      "لقطة قريبة لحيوان واحد أو غرض يومي",
+      "نبات أو طعام أو منظر ذو عنصر رئيسي واضح"
+    ],
+    "poor": [
+      "مشاهد مزدحمة يصعب اختزالها في فعل واحد",
+      "طلب الحفاظ على كل التفاصيل فوتوغرافية في النصف السفلي",
+      "طلب خلفية مزخرفة أو نص تفسيري طويل"
+    ]
+  }
+}
