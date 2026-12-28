@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 389｜Thought-Box Doodle Comic: keeps the photo as a true photograph in the upper half, then turns its subject and a specific action into a minimalist single-panel comic below. A large hand-drawn frame with wobbly, even-weight, round-ended lines holds a centred, multi-line inner thought in lettering drawn with the same pen. At the frame's lower edge, a tiny dot-eyed figure and one simple prop are undercut by a short reply in a speech bubble on the right. A single pale, low-chroma accent drawn from the photo colours the design; the clean white ground, balanced margins and empty areas stay free of decoration. Outputs PNG top-bottom comparisons or design-only images from one photo or a folder. Use when the user invokes xxd-panel-389 or asks for a hand-drawn thought-box comic with a small figure, one prop and a dry reply from a photo.",
-  "short_description": "心声涂框：把照片里的动作画成大字心声与小人回话的单格漫画",
+  "short_description": "粗线出头框·单线涂鸦·心声留言板：把照片里的动作画成大字心声与小人回话的单格漫画",
   "zh-CN": {
-    "name": "心声涂框",
+    "name": "粗线出头框·单线涂鸦·心声留言板",
+    "old_name": "心声涂框",
+    "open": "粗圆头笔在白纸上沙沙划出交叉出头的框。框里写满大字，小人缩在底边，右侧气泡在拆台。",
+    "points": [
+      {
+        "title": "把山坡的绿借来垫底",
+        "text": "「再走一小段，就能看到更远的山了…」，这是徒步那张的大字。框底借了山坡的浅绿叠成几层矮山。小人还窝在山脚，山看着就更远了。",
+        "sample": "sample-01.png"
+      },
+      {
+        "title": "尾巴后的小黄花也带上了",
+        "text": "水边那张，苍鹭尾巴后挨着一朵小黄花，框底照样留着它俩。大鸟缩成几笔简画，留着黄尖嘴和灰翅膀。小花在原位当记号，简笔就对上了号。",
+        "sample": "sample-03.png"
+      }
+    ],
+    "trick": "框里大半留给大字，小人和道具压在底边，右侧用气泡打破对称。大字先把正经架势摆足，底下的气泡再拆台，反差就出来了。",
+    "trick_prompt": "白底等粗圆头单线涂鸦，框角出头交叉，居中写大号心声，小人和道具缩在底边，右侧气泡拆台，局部淡彩点缀。",
+    "when": "正在发生小事、好配心声的照片：山路独行的人、草地里的狗、一杯拉花咖啡。",
     "tagline": "把照片里的具体动作变成大字心声、小人和一句拆台回话。",
     "look": "上半保留原照片的真实摄影样子，不加新字。下半是纯白底的单格漫画：等粗、圆头、微微抖动的线条画出四角交叉出头的大框，框内居中写多行心声，字和线像出自同一支笔；框下沿缩着点眼短横嘴的小人和一件简笔道具，右侧气泡补上一句短回话。照片中的颜色只取一处淡淡的低纯度粉彩，图文占据下半大部分，边距匀净，空白处不加装饰。",
     "traits": [

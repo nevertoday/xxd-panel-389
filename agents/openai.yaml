@@ -1,4 +1,4 @@
 interface:
   display_name: "XXD Panel 389"
-  short_description: "心声涂框：把照片里的动作画成大字心声与小人回话的单格漫画"
+  short_description: "粗线出头框·单线涂鸦·心声留言板：把照片里的动作画成大字心声与小人回话的单格漫画"
   default_prompt: "Use $xxd-panel-389 to turn my photo into Thought-Box Doodle Comic artwork."
